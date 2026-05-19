@@ -26,11 +26,10 @@ The system allows storing doctor information and managing patient appointments.
 - Paste it inside:
 
 
-
 ### Step 3: Run Project
 - Open browser
 - Go to:
-
+  http://localhost/your-project-folder-name
 
 ---
 
@@ -83,7 +82,3 @@ Default database settings:
 If your MySQL has a password, update it in the PHP file:
 ```php
 $password = 'your_password';
-
-
-
-If you want a **:contentReference[oaicite:0]{index=0}** or a **:contentReference[oaicite:1]{index=1}**, I can make that too 👍
